@@ -1,17 +1,18 @@
 import Image from 'next/image'
 import Nexa from '@/components/ui/nexa-canvas-hero'
-import { faqs, images, profile, stats, timeline } from '@/lib/profile'
+import { faqs, gallery, images, profile, startup, stats, timeline } from '@/lib/profile'
 
 const nav = [
   { label: 'About', href: '#about' },
   { label: 'Achievements', href: '#achievements' },
+  { label: 'Startup', href: '#startup' },
   { label: 'Gallery', href: '#gallery' },
   { label: 'FAQ', href: '#faq' }
 ]
 
 export default function Home() {
   return (
-    <main id='top'>
+    <main id='top' className='font-sans'>
       {/* eslint-disable-next-line @next/next/no-page-custom-font */}
       <link rel='preconnect' href='https://fonts.googleapis.com' />
       <link rel='preconnect' href='https://fonts.gstatic.com' crossOrigin='anonymous' />
@@ -61,6 +62,22 @@ export default function Home() {
           />
         </section>
 
+        <section id='startup' aria-labelledby='startup-h'>
+          <h2 id='startup-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
+            A startup built alongside Class 12
+          </h2>
+          <p className='text-foreground/80 mt-4 max-w-3xl leading-relaxed'>{startup.intro}</p>
+          <div className='mt-8 grid gap-4 md:grid-cols-2'>
+            {startup.products.map(p => (
+              <article key={p.name} className='bg-card rounded-2xl border p-6'>
+                <p className='text-foreground/60 text-xs font-semibold tracking-[0.12em] uppercase'>{p.forWho}</p>
+                <h3 className='mt-2 text-2xl font-black'>{p.name}</h3>
+                <p className='text-foreground/75 mt-3 leading-relaxed'>{p.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <section id='achievements' aria-labelledby='ach-h'>
           <h2 id='ach-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
             Achievements, class by class
@@ -87,24 +104,25 @@ export default function Home() {
           <h2 id='gal-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
             Gallery
           </h2>
-          <div className='mt-8 grid gap-4 sm:grid-cols-2'>
-            <Image
-              src={images.ncc.src}
-              alt={images.ncc.alt}
-              width={images.ncc.w}
-              height={images.ncc.h}
-              sizes='(min-width: 640px) 50vw, 100vw'
-              className='rounded-2xl border'
-            />
-            <Image
-              src={images.portrait.src}
-              alt={images.portrait.alt}
-              width={images.portrait.w}
-              height={images.portrait.h}
-              sizes='(min-width: 640px) 50vw, 100vw'
-              className='h-full rounded-2xl border object-cover'
-            />
-          </div>
+          {gallery.map(group => (
+            <div key={group.id} className='mt-10'>
+              <h3 className='text-foreground/70 text-lg font-semibold'>{group.title}</h3>
+              <div className='mt-4 columns-2 gap-3 sm:columns-3 [&>*]:mb-3'>
+                {group.photos.map(ph => (
+                  <Image
+                    key={ph.src}
+                    src={ph.src}
+                    alt={ph.alt}
+                    width={ph.w}
+                    height={ph.h}
+                    sizes='(min-width: 640px) 33vw, 50vw'
+                    loading='lazy'
+                    className='w-full break-inside-avoid rounded-xl border'
+                  />
+                ))}
+              </div>
+            </div>
+          ))}
         </section>
 
         <section id='faq' aria-labelledby='faq-h'>

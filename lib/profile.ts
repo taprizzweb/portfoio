@@ -98,7 +98,8 @@ export const timeline: Year[] = [
       'Gold medal, solo singing',
       'Silver medal, group singing',
       'Silver medal, volleyball tournament',
-      'Participated in 67th School Games district'
+      'Participated in 67th School Games district',
+      'Cultural Secretary, Sarabhai House'
     ]
   },
   { cls: 'Class 8', session: '2022-23', items: ['School rank 20 in IMO'] },
@@ -146,3 +147,75 @@ export const faqs = [
     a: 'He scored 94% in the Class 10 CBSE board examinations and is a Class 10 merit holder. He is completing Class 12 in 2026-27.'
   }
 ]
+
+export interface Photo {
+  src: string
+  w: number
+  h: number
+  alt: string
+}
+
+const g = (file: string, w: number, h: number, alt: string): Photo => ({ src: `/images/gallery/${file}.webp`, w, h, alt })
+
+export const gallery: { id: string; title: string; photos: Photo[] }[] = [
+  {
+    id: 'sports',
+    title: 'Sports: Taekwondo & Muay Thai',
+    photos: [
+      g('saksham-barnela-taekwondo-school-games-gold', 716, 929, 'Saksham Barnela with a trophy and medal after the School Games Taekwondo tournament'),
+      g('saksham-barnela-taekwondo-school-games-team', 1170, 966, 'Taekwondo team group photo after the School Games district tournament'),
+      g('saksham-barnela-cbse-west-zone-taekwondo-medal-2025-26', 676, 680, 'CBSE West Zone Taekwondo 2025-26 medal ceremony'),
+      g('saksham-barnela-cbse-west-zone-taekwondo-silver-2025-26', 676, 680, 'CBSE West Zone Taekwondo 2025-26 silver medal podium'),
+      g('saksham-barnela-cbse-west-zone-taekwondo-2024-25', 676, 680, 'CBSE West Zone Taekwondo 2024-25 with a medal'),
+      g('saksham-barnela-taekwondo-pinnacle-public-school-2024-25', 680, 680, 'Taekwondo players at Pinnacle Public School, CBSE West Zone 2024-25'),
+      g('saksham-barnela-muay-thai-national-bout', 672, 672, 'Muay Thai bout at the 7th Official Muay Thai Senior Nationals'),
+      g('saksham-barnela-muay-thai-senior-nationals-bronze', 672, 672, 'Bronze medal at the 7th Official Muay Thai Senior Nationals'),
+      g('saksham-barnela-junior-taekwondo-podium', 974, 1199, 'Junior Taekwondo podium with certificates'),
+      g('saksham-barnela-inter-school-taekwondo-team', 1400, 738, 'Inter-school Taekwondo tournament group with medals and certificates'),
+      g('saksham-barnela-medal-collection', 1322, 778, 'Collection of gold and silver medals won since class 2')
+    ]
+  },
+  {
+    id: 'leadership',
+    title: 'Leadership & school',
+    photos: [
+      g('saksham-barnela-sports-captain-mps-international', 1166, 958, 'Sports Captain of MPS International receiving the trophy with the Principal'),
+      g('saksham-barnela-principals-trophy-handshake', 712, 396, 'Receiving the Principal’s Trophy at MPS International'),
+      g('saksham-barnela-class-10-merit-award', 716, 921, 'Class 10 merit award with a gold medal')
+    ]
+  },
+  {
+    id: 'ncc',
+    title: 'NCC',
+    photos: [
+      g('saksham-barnela-ncc-cadets-group', 974, 989, 'NCC cadets in uniform with their instructor'),
+      g('saksham-barnela-ncc-best-cadet-medal', 462, 995, 'NCC best cadet with a medal and certificate')
+    ]
+  },
+  {
+    id: 'culture-startup',
+    title: 'Culture & startup',
+    photos: [
+      g('saksham-barnela-school-orchestra-parvarish', 1136, 896, 'School orchestra performance at the Parvarish annual function'),
+      g('saksham-barnela-taprizz-founder-jaipur', 676, 656, 'Saksham Barnela, founder of Taprizz, in Jaipur')
+    ]
+  }
+]
+
+export const startup = {
+  name: 'Taprizz',
+  intro:
+    'A startup built alongside Class 12 that helps hotels, homestays, cafes and salons give their guests a better experience. 4–5 real clients in the first 20 days, with products live in cafes among Jaipur’s top 10.',
+  products: [
+    {
+      name: 'Taprizz',
+      forWho: 'For cafes and salons',
+      text: 'NFC and QR AI review plates. A customer taps, answers a few quick questions, and posts a Google review in seconds.'
+    },
+    {
+      name: 'Padharoso',
+      forWho: 'For hotels and homestays',
+      text: 'A digital concierge reached through one QR code, giving guests local guidance and services in their own language.'
+    }
+  ]
+}
