@@ -1,13 +1,15 @@
 # Saksham Barnela
 
-> Saksham Barnela is a young personality from Jaipur, Rajasthan, son of Govind Sharma. A student of MPS International since class 1, he is an entrepreneur, a national-level athlete in Taekwondo and Muay Thai, an NCC best cadet, a singer, an artist, a class 10th merit holder (94%) and an RSS volunteer.
+> Saksham Barnela is the founder of Taprizz, a national-level Taekwondo and Muay Thai medallist, Sports Captain and NCC Best Cadet at MPS International, from Jaipur, Rajasthan, India. He is the son of Govind Sharma.
 
-## Highlights
-- Principal's Trophy and Best NCC Cadet award, MPS International annual function 2026-27
-- Sports Captain (2026-27) and Deputy Head Boy of MPS International
-- Gold medal, Taekwondo Nationals; Bronze medal, 7th Official Muay Thai Senior Nationals
-- Founder of a startup helping hotels and cafes improve guest experience; 4-5 real clients in 20 days, including Jaipur top-10 cafes
-- Silver, CBSE West Zone; Gold, School Games district; Silver, Indian Taekwondo junior state tournament
+## In short
+- Founder of Taprizz (NFC and QR AI review plates for cafes and salons) and Padharoso (QR digital concierge for hotels and homestays), built alongside Class 12. 4-5 real clients in the first 20 days; products live in top-10 Jaipur cafes.
+- Gold, Taekwondo Nationals (2025-26). Bronze, 7th Official Muay Thai Senior Nationals (2025-26). Silver, Indian Taekwondo official junior state tournament (2026-27). Silver, CBSE West Zone (2025-26). Gold, School Games District (2025-26 and 2026-27).
+- Sports Captain (2026-27) and Deputy Head Boy (2025-26) of MPS International, Jaipur. Principal's Trophy and Best NCC Cadet award at the 2026-27 annual function.
+- 94% in Class 10 CBSE boards (merit holder). Singer (Gold, solo singing), artist, school orchestra, RSS volunteer.
+- Studied at MPS International, Jaipur, from Class 1 (2015) to Class 12 (2026-27).
 
 ## Pages
-- Home: full profile, year-by-year achievements and FAQ
+- [Home: profile, quick facts, achievements by class, FAQ](/)
+- [Sports: every medal by level (National, State, Zonal, District)](/sports)
+- [Taprizz: the startup founded by Saksham Barnela](/taprizz)

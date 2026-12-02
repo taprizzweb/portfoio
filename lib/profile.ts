@@ -7,10 +7,14 @@ export const profile = {
   region: 'Rajasthan',
   country: 'IN',
   school: 'MPS International, Jaipur',
-  tagline: 'Young entrepreneur, national-level athlete, NCC best cadet and singer from Jaipur',
+  tagline: 'Founder of Taprizz. Sports Captain of MPS International. National medallist in Taekwondo and Muay Thai. NCC Best Cadet. From Jaipur.',
+  headline: 'Founder of Taprizz & National Medallist from Jaipur',
+  // Add real profile links here (Instagram, LinkedIn, Taprizz website...). They are fed into the structured data
+  // as `sameAs`, which is how Google and AI tools confirm that all these pages are the same person.
+  sameAs: [] as string[],
   summary:
     'Saksham Barnela is a young personality from Jaipur, Rajasthan, and the son of Govind Sharma. A student of MPS International since class 1, he is an entrepreneur, a national-level athlete in two sports (Taekwondo and Muay Thai), a singer, an artist, a class 10th merit holder, an NCC best cadet and an RSS volunteer, with achievements across academics, cultural activities and sports.',
-  roles: ['Entrepreneur', 'National Athlete', 'NCC Best Cadet', 'Singer', 'Artist', 'RSS Volunteer']
+  roles: ['Founder of Taprizz', 'National Medallist', 'Sports Captain', 'NCC Best Cadet', 'Singer', 'Artist']
 }
 
 export const images = {
@@ -145,6 +149,22 @@ export const faqs = [
   {
     q: 'What are his academic results?',
     a: 'He scored 94% in the Class 10 CBSE board examinations and is a Class 10 merit holder. He is completing Class 12 in 2026-27.'
+  },
+  {
+    q: 'Who founded Taprizz?',
+    a: 'Taprizz was founded by Saksham Barnela, a Class 12 student from Jaipur. It makes NFC and QR AI review plates that let a customer tap, answer a few quick questions and post a Google review in seconds.'
+  },
+  {
+    q: 'What is Padharoso?',
+    a: 'Padharoso is a digital concierge for hotels and homestays, built by Saksham Barnela. Guests scan one QR code and get local guidance and services in their own language.'
+  },
+  {
+    q: 'Is Saksham Barnela a national-level athlete?',
+    a: 'Yes. He won Gold at the Taekwondo Nationals and Bronze at the 7th Official Muay Thai Senior Nationals in 2025-26, and also took part in the CBSE Nationals. He has medals at district, state and zonal level too.'
+  },
+  {
+    q: 'Where is Saksham Barnela from?',
+    a: 'Saksham Barnela is from Jaipur, Rajasthan, India, and has studied at MPS International in Jaipur from Class 1.'
   }
 ]
 
@@ -219,3 +239,52 @@ export const startup = {
     }
   ]
 }
+
+export const punchLines = [
+  'Founder of Taprizz, built alongside Class 12.',
+  'National medallist: Gold at Taekwondo Nationals, Bronze at the Muay Thai Senior Nationals.',
+  'Sports Captain and Deputy Head Boy of MPS International.',
+  'NCC Best Cadet and Principal’s Trophy winner, 2026‑27.',
+  '94% in Class 10. On stage as a singer. Medals since Class 2.',
+  'From Jaipur, Rajasthan.'
+]
+
+export const facts: [string, string][] = [
+  ['Full name', 'Saksham Barnela'],
+  ['From', 'Jaipur, Rajasthan, India'],
+  ['Father', 'Govind Sharma'],
+  ['School', 'MPS International, Jaipur (Class 1 to Class 12)'],
+  ['Startup', 'Founder of Taprizz (NFC and QR review plates) and Padharoso (digital concierge for hotels)'],
+  ['Sports', 'Taekwondo and Muay Thai. National-level medallist in both'],
+  ['Biggest medals', 'Gold, Taekwondo Nationals (2025-26). Bronze, 7th Official Muay Thai Senior Nationals (2025-26)'],
+  ['Leadership', 'Sports Captain (2026-27), Deputy Head Boy (2025-26), Cultural Secretary of Sarabhai House (2023-24)'],
+  ['NCC', 'Best Cadet. Highest medal achiever title in CATC-II. Led a self-defence camp at the CATC NCC camp'],
+  ['Academics', '94% in Class 10 CBSE boards, merit holder. School rank 20 in IMO (Class 8)'],
+  ['Culture', 'Singer (Gold in solo singing, Class 9), artist, school orchestra, Rajasthani folk performer'],
+  ['Service', 'RSS volunteer']
+]
+
+export type Level = 'National' | 'State' | 'Zonal' | 'District' | 'Inter-school'
+
+export interface Medal {
+  year: string
+  event: string
+  sport: string
+  level: Level
+  result: string
+}
+
+export const medals: Medal[] = [
+  { year: '2026-27', event: 'School Games District', sport: 'Taekwondo', level: 'District', result: 'Gold' },
+  { year: '2026-27', event: 'Indian Taekwondo official junior state tournament', sport: 'Taekwondo', level: 'State', result: 'Silver' },
+  { year: '2026-27', event: '70th School Games State', sport: 'Taekwondo', level: 'State', result: 'Selected' },
+  { year: '2025-26', event: 'Taekwondo Nationals', sport: 'Taekwondo', level: 'National', result: 'Gold' },
+  { year: '2025-26', event: '7th Official Muay Thai Senior Nationals', sport: 'Muay Thai', level: 'National', result: 'Bronze' },
+  { year: '2025-26', event: 'CBSE West Zone', sport: 'Taekwondo', level: 'Zonal', result: 'Silver' },
+  { year: '2025-26', event: 'CBSE Nationals', sport: 'Taekwondo', level: 'National', result: 'Participated' },
+  { year: '2025-26', event: '69th School Games District', sport: 'Taekwondo', level: 'District', result: 'Gold' },
+  { year: '2024-25', event: 'CBSE West Zone', sport: 'Taekwondo', level: 'Zonal', result: 'Bronze' },
+  { year: '2024-25', event: '68th School Games District', sport: 'Taekwondo', level: 'District', result: 'Silver' },
+  { year: '2023-24', event: 'Volleyball tournament', sport: 'Volleyball', level: 'Inter-school', result: 'Silver' },
+  { year: '2018-19', event: 'Inter-school Taekwondo, St. Edmunds School', sport: 'Taekwondo', level: 'Inter-school', result: 'Silver' }
+]
