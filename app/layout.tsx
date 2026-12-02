@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     'national athlete Jaipur'
   ],
   alternates: { canonical: '/' },
-  // Google Search Console HTML-tag verification: set GOOGLE_SITE_VERIFICATION in Vercel (just the content value).
-  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
+  // Google Search Console HTML-tag verification (a public token, not a secret). Override with GOOGLE_SITE_VERIFICATION.
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION ?? 'NDFEFpeXb1eEN5HrTdk0rR0YBCcH1WTCfS5gcOj27xs' },
   openGraph: {
     type: 'profile',
     url: '/',
