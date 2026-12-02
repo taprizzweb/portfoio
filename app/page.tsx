@@ -1,0 +1,130 @@
+import Image from 'next/image'
+import Nexa from '@/components/ui/nexa-canvas-hero'
+import { faqs, images, profile, stats, timeline } from '@/lib/profile'
+
+const nav = [
+  { label: 'About', href: '#about' },
+  { label: 'Achievements', href: '#achievements' },
+  { label: 'Gallery', href: '#gallery' },
+  { label: 'FAQ', href: '#faq' }
+]
+
+export default function Home() {
+  return (
+    <main id='top'>
+      {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+      <link rel='preconnect' href='https://fonts.googleapis.com' />
+      <link rel='preconnect' href='https://fonts.gstatic.com' crossOrigin='anonymous' />
+      {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+      <link
+        rel='stylesheet'
+        href='https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,900&family=Figtree:wght@400..700&display=swap'
+      />
+
+      <Nexa
+        brand={{ mark: 'SB', name: 'SAKSHAM', href: '#top' }}
+        navLinks={nav}
+        status={{ label: 'Building a startup in Jaipur', href: '#about' }}
+        title={'SAKSHAM\nBARNELA'}
+        description={profile.tagline + '. Son of Govind Sharma, student of MPS International.'}
+        disciplines={profile.roles}
+        craftLabel='I am a'
+        primaryAction={{ label: 'See Achievements', href: '#achievements' }}
+        secondaryAction={{ label: 'About Me', href: '#about' }}
+        stats={stats}
+        canvasLabel='Jaipur, Rajasthan'
+      />
+
+      <div className='mx-auto max-w-5xl space-y-24 px-5 py-20 sm:px-8'>
+        <section id='about' aria-labelledby='about-h' className='grid items-center gap-10 md:grid-cols-2'>
+          <div className='space-y-5'>
+            <h2 id='about-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
+              About Saksham Barnela
+            </h2>
+            <p className='text-foreground/80 leading-relaxed'>
+              I am <strong>Saksham Barnela</strong>, son of <strong>{profile.fatherName}</strong>, from {profile.city}. I have studied at{' '}
+              {profile.school} from class 1 and have experienced almost everything a student can think of. I am an entrepreneur, a
+              national athlete in two sports, a singer, an artist, a class 10th merit holder (94%), an NCC best cadet and an RSS volunteer.
+            </p>
+            <p className='text-foreground/80 leading-relaxed'>
+              I began my school journey in 2015 and have won in all three fields: academics, cultural activities and sports. Today I am
+              completing class 12 while building a startup that helps hotels and cafes give their guests a better experience.
+            </p>
+          </div>
+          <Image
+            src={images.trophy.src}
+            alt={images.trophy.alt}
+            width={images.trophy.w}
+            height={images.trophy.h}
+            sizes='(min-width: 768px) 440px, 100vw'
+            className='mx-auto max-h-[560px] w-auto rounded-2xl border object-cover'
+          />
+        </section>
+
+        <section id='achievements' aria-labelledby='ach-h'>
+          <h2 id='ach-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
+            Achievements, class by class
+          </h2>
+          <ol className='mt-10 space-y-10 border-l pl-6 sm:pl-8'>
+            {timeline.map(y => (
+              <li key={y.cls} className='relative'>
+                <span aria-hidden className='bg-foreground absolute top-2 -left-[31px] size-2.5 rounded-full sm:-left-[39px]' />
+                <h3 className='text-xl font-bold'>
+                  {y.cls} <span className='text-foreground/50 text-base font-medium'>({y.session})</span>
+                </h3>
+                {y.note && <p className='text-foreground/70 mt-1 text-sm'>{y.note}</p>}
+                <ul className='text-foreground/80 mt-3 list-disc space-y-1.5 pl-5 text-[15px]'>
+                  {y.items.map(i => (
+                    <li key={i}>{i}</li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section id='gallery' aria-labelledby='gal-h'>
+          <h2 id='gal-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
+            Gallery
+          </h2>
+          <div className='mt-8 grid gap-4 sm:grid-cols-2'>
+            <Image
+              src={images.ncc.src}
+              alt={images.ncc.alt}
+              width={images.ncc.w}
+              height={images.ncc.h}
+              sizes='(min-width: 640px) 50vw, 100vw'
+              className='rounded-2xl border'
+            />
+            <Image
+              src={images.portrait.src}
+              alt={images.portrait.alt}
+              width={images.portrait.w}
+              height={images.portrait.h}
+              sizes='(min-width: 640px) 50vw, 100vw'
+              className='h-full rounded-2xl border object-cover'
+            />
+          </div>
+        </section>
+
+        <section id='faq' aria-labelledby='faq-h'>
+          <h2 id='faq-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
+            Frequently asked questions
+          </h2>
+          <div className='mt-8 space-y-3'>
+            {faqs.map(f => (
+              <details key={f.q} className='bg-card rounded-xl border p-4'>
+                <summary className='cursor-pointer font-semibold'>{f.q}</summary>
+                <p className='text-foreground/75 mt-3 leading-relaxed'>{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      </div>
+
+      <footer className='text-foreground/60 border-t px-5 py-8 text-center text-sm'>
+        © 2026 {profile.name} · {profile.city}, {profile.region}, India
+      </footer>
+    </main>
+  )
+}
