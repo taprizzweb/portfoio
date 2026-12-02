@@ -8,7 +8,7 @@ import { SITE_URL, gallery, medals, profile } from '@/lib/profile'
 
 const title = 'Saksham Barnela Sports: Taekwondo & Muay Thai medals (National, State, Zonal, District)'
 const description =
-  'Every medal of Saksham Barnela from Jaipur: Gold at Taekwondo Nationals, Bronze at the 7th Official Muay Thai Senior Nationals, Silver at CBSE West Zone and the Indian Taekwondo junior state tournament, plus District gold medals.'
+  'Every medal of Saksham Barnela from Jaipur: Bronze at the 7th Official Muay Thai Senior Nationals, Silver at CBSE West Zone and the Indian Taekwondo junior state tournament, plus District gold medals.'
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -34,7 +34,7 @@ export default function Sports() {
       <h1 className='mt-2 text-4xl font-black tracking-tight sm:text-6xl'>Saksham Barnela: Taekwondo & Muay Thai</h1>
       <p className='text-foreground/80 mt-5 max-w-3xl text-lg leading-relaxed'>
         {profile.name} from {profile.city} is a national-level athlete in two sports. He won{' '}
-        <strong>Gold at the Taekwondo Nationals</strong> and <strong>Bronze at the 7th Official Muay Thai Senior Nationals</strong> in
+        <strong>Bronze at the 7th Official Muay Thai Senior Nationals</strong> in
         2025-26, and has medals at state, zonal (CBSE West Zone) and district level. He is the Sports Captain of MPS International.
       </p>
 

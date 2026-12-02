@@ -7,7 +7,7 @@ export const profile = {
   region: 'Rajasthan',
   country: 'IN',
   school: 'MPS International, Jaipur',
-  tagline: 'Principal’s Trophy winner and Best NCC Cadet. Founder of Taprizz. National medallist in Taekwondo and Muay Thai. Sports Captain of MPS International. From Jaipur.',
+  tagline: 'Principal’s Trophy winner and Best NCC Cadet. Founder of Taprizz. National Muay Thai medallist and Taekwondo player. Sports Captain of MPS International. From Jaipur.',
   headline: 'Principal’s Trophy Winner, Best NCC Cadet & Founder of Taprizz, Jaipur',
   // Add real profile links here (Instagram, LinkedIn, Taprizz website...). They are fed into the structured data
   // as `sameAs`, which is how Google and AI tools confirm that all these pages are the same person.
@@ -74,11 +74,9 @@ export const timeline: Year[] = [
       'Participated in CBSE Nationals',
       'Gold medal, 69th School Games district',
       'Participated in School Games state tournament',
-      'Gold medal, Taekwondo Nationals',
       '1–2 medals in open tournaments',
       'Took up Muay Thai after the Taekwondo season',
-      'Bronze medal, 7th Official Muay Thai Senior Nationals',
-      'Selected as Deputy Head Boy of MPS International'
+      'Bronze medal, 7th Official Muay Thai Senior Nationals'
     ]
   },
   {
@@ -137,7 +135,7 @@ export const faqs = [
   },
   {
     q: 'What has Saksham Barnela achieved in sports?',
-    a: 'He won Gold at the Taekwondo Nationals, Bronze at the 7th Official Muay Thai Senior Nationals, Silver at the CBSE West Zone tournament and the Indian Taekwondo official junior state tournament, and several School Games district medals. He is the Sports Captain of MPS International.'
+    a: 'He won Bronze at the 7th Official Muay Thai Senior Nationals, Silver at the CBSE West Zone tournament and the Indian Taekwondo official junior state tournament, and several School Games district medals. He is the Sports Captain of MPS International.'
   },
   {
     q: 'What startup has Saksham Barnela started?',
@@ -145,7 +143,7 @@ export const faqs = [
   },
   {
     q: 'What awards has Saksham Barnela received at MPS International?',
-    a: 'Saksham Barnela won the Principal’s Trophy of MPS International and the Best NCC Cadet award at the annual function of the 2026-27 session. He has also served as Sports Captain and Deputy Head Boy.'
+    a: 'Saksham Barnela won the Principal’s Trophy of MPS International and the Best NCC Cadet award at the annual function of the 2026-27 session. He is also the Sports Captain of MPS International.'
   },
   {
     q: 'Did Saksham Barnela win the Principal’s Trophy?',
@@ -169,7 +167,7 @@ export const faqs = [
   },
   {
     q: 'Is Saksham Barnela a national-level athlete?',
-    a: 'Yes. He won Gold at the Taekwondo Nationals and Bronze at the 7th Official Muay Thai Senior Nationals in 2025-26, and also took part in the CBSE Nationals. He has medals at district, state and zonal level too.'
+    a: 'Yes. He won Bronze at the 7th Official Muay Thai Senior Nationals in 2025-26 and also took part in the CBSE Nationals. He has medals at district, state and zonal level too.'
   },
   {
     q: 'Where is Saksham Barnela from?',
@@ -252,8 +250,8 @@ export const startup = {
 export const punchLines = [
   'Principal’s Trophy winner and Best NCC Cadet, MPS International 2026‑27.',
   'Founder of Taprizz, built alongside Class 12.',
-  'National medallist: Gold at Taekwondo Nationals, Bronze at the Muay Thai Senior Nationals.',
-  'Sports Captain and Deputy Head Boy of MPS International.',
+  'National medallist: Bronze at the Muay Thai Senior Nationals.',
+  'Sports Captain of MPS International.',
   '94% in Class 10. On stage as a singer. Medals since Class 2.',
   'From Jaipur, Rajasthan.'
 ]
@@ -265,9 +263,9 @@ export const facts: [string, string][] = [
   ['Father', 'Govind Sharma'],
   ['School', 'MPS International, Jaipur (Class 1 to Class 12)'],
   ['Startup', 'Founder of Taprizz (NFC and QR review plates) and Padharoso (digital concierge for hotels)'],
-  ['Sports', 'Taekwondo and Muay Thai. National-level medallist in both'],
-  ['Biggest medals', 'Gold, Taekwondo Nationals (2025-26). Bronze, 7th Official Muay Thai Senior Nationals (2025-26)'],
-  ['Leadership', 'Sports Captain (2026-27), Deputy Head Boy (2025-26), Cultural Secretary of Sarabhai House (2023-24)'],
+  ['Sports', 'Taekwondo and Muay Thai. National medallist in Muay Thai, with state, zonal and district medals in Taekwondo'],
+  ['Biggest medals', 'Bronze, 7th Official Muay Thai Senior Nationals (2025-26). Silver, Indian Taekwondo official junior state tournament (2026-27). Silver, CBSE West Zone (2025-26)'],
+  ['Leadership', 'Sports Captain (2026-27), Cultural Secretary of Sarabhai House (2023-24)'],
   ['NCC', 'Best Cadet. Highest medal achiever title in CATC-II. Led a self-defence camp at the CATC NCC camp'],
   ['Academics', '94% in Class 10 CBSE boards, merit holder. School rank 20 in IMO (Class 8)'],
   ['Culture', 'Singer (Gold in solo singing, Class 9), artist, school orchestra, Rajasthani folk performer'],
@@ -288,7 +286,6 @@ export const medals: Medal[] = [
   { year: '2026-27', event: 'School Games District', sport: 'Taekwondo', level: 'District', result: 'Gold' },
   { year: '2026-27', event: 'Indian Taekwondo official junior state tournament', sport: 'Taekwondo', level: 'State', result: 'Silver' },
   { year: '2026-27', event: '70th School Games State', sport: 'Taekwondo', level: 'State', result: 'Selected' },
-  { year: '2025-26', event: 'Taekwondo Nationals', sport: 'Taekwondo', level: 'National', result: 'Gold' },
   { year: '2025-26', event: '7th Official Muay Thai Senior Nationals', sport: 'Muay Thai', level: 'National', result: 'Bronze' },
   { year: '2025-26', event: 'CBSE West Zone', sport: 'Taekwondo', level: 'Zonal', result: 'Silver' },
   { year: '2025-26', event: 'CBSE Nationals', sport: 'Taekwondo', level: 'National', result: 'Participated' },
@@ -318,8 +315,6 @@ export const topAwards = [
 
 export const moreAwards = [
   'Sports Captain of MPS International (2026-27)',
-  'Deputy Head Boy of MPS International (2025-26)',
-  'Gold, Taekwondo Nationals (2025-26)',
   'Bronze, 7th Official Muay Thai Senior Nationals (2025-26)',
   'Class 10 merit holder, 94% in the CBSE boards (2024-25)',
   'Title of highest medal achiever in NCC, CATC-II (2023-24)',

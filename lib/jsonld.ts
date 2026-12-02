@@ -29,7 +29,6 @@ export const personNode = {
     "Principal's Trophy, MPS International (2026-27)",
     'Best NCC Cadet, MPS International (2026-27)',
     'Highest medal achiever title in NCC, CATC-II (2023-24)',
-    'Gold Medal, Taekwondo Nationals (2025-26)',
     'Bronze Medal, 7th Official Muay Thai Senior Nationals (2025-26)',
     'Silver Medal, Indian Taekwondo official junior state tournament (2026-27)',
     'Silver Medal, CBSE West Zone (2025-26)',

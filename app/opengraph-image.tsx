@@ -11,7 +11,7 @@ export default function OG() {
         <div style={{ fontSize: 28, letterSpacing: 6, color: '#c6f432', display: 'flex' }}>JAIPUR · RAJASTHAN</div>
         <div style={{ fontSize: 110, fontWeight: 900, lineHeight: 1, marginTop: 24, display: 'flex' }}>SAKSHAM BARNELA</div>
         <div style={{ fontSize: 40, marginTop: 32, color: '#d4d4d4', lineHeight: 1.3, display: 'flex' }}>
-          Principal’s Trophy Winner · Best NCC Cadet · Founder of Taprizz · National medallist
+          Principal’s Trophy Winner · Best NCC Cadet · Founder of Taprizz · National Muay Thai medallist
         </div>
       </div>
     ),

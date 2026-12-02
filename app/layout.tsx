@@ -7,7 +7,7 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] })
 
 const title = `${profile.name}: ${profile.headline}`
-const description = `${profile.name} (son of ${profile.fatherName}) from ${profile.city}: founder of Taprizz, Gold at Taekwondo Nationals, Bronze at Muay Thai Senior Nationals, Sports Captain and NCC Best Cadet at MPS International.`
+const description = `${profile.name} (son of ${profile.fatherName}) from ${profile.city}: founder of Taprizz, Bronze at the Muay Thai Senior Nationals, Sports Captain and NCC Best Cadet at MPS International.`
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
