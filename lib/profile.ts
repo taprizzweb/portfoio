@@ -105,7 +105,6 @@ export const timeline: Year[] = [
       'Cultural Secretary, Sarabhai House'
     ]
   },
-  { cls: 'Class 8', session: '2022-23', items: ['School rank 20 in IMO'] },
   {
     cls: 'Class 5',
     session: '2019-20',
@@ -267,7 +266,7 @@ export const facts: [string, string][] = [
   ['Biggest medals', 'Bronze, 7th Official Muay Thai Senior Nationals (2025-26). Silver, Indian Taekwondo official junior state tournament (2026-27). Silver, CBSE West Zone (2025-26)'],
   ['Leadership', 'Sports Captain (2026-27), Cultural Secretary of Sarabhai House (2023-24)'],
   ['NCC', 'Best Cadet. Highest medal achiever title in CATC-II. Led a self-defence camp at the CATC NCC camp'],
-  ['Academics', '94% in Class 10 CBSE boards, merit holder. School rank 20 in IMO (Class 8)'],
+  ['Academics', '94% in Class 10 CBSE boards, merit holder'],
   ['Culture', 'Singer (Gold in solo singing, Class 9), artist, school orchestra, Rajasthani folk performer'],
   ['Service', 'RSS volunteer']
 ]
