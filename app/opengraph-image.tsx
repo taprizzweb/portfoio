@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og'
 
-export const alt = 'Saksham Barnela: Founder of Taprizz & National Medallist from Jaipur'
+export const alt = 'Saksham Barnela: Principal’s Trophy Winner, Best NCC Cadet & Founder of Taprizz'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -11,7 +11,7 @@ export default function OG() {
         <div style={{ fontSize: 28, letterSpacing: 6, color: '#c6f432', display: 'flex' }}>JAIPUR · RAJASTHAN</div>
         <div style={{ fontSize: 110, fontWeight: 900, lineHeight: 1, marginTop: 24, display: 'flex' }}>SAKSHAM BARNELA</div>
         <div style={{ fontSize: 40, marginTop: 32, color: '#d4d4d4', lineHeight: 1.3, display: 'flex' }}>
-          Founder of Taprizz · National medallist in Taekwondo & Muay Thai · Sports Captain · NCC Best Cadet
+          Principal’s Trophy Winner · Best NCC Cadet · Founder of Taprizz · National medallist
         </div>
       </div>
     ),

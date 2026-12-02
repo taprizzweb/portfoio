@@ -11,6 +11,7 @@ export function PageShell({ children }: { children: React.ReactNode }) {
           </Link>
           <div className='text-foreground/80 flex gap-5 text-sm font-medium'>
             <Link href='/#facts'>Quick facts</Link>
+            <Link href='/awards'>Awards</Link>
             <Link href='/sports'>Sports</Link>
             <Link href='/taprizz'>Taprizz</Link>
           </div>
@@ -21,7 +22,9 @@ export function PageShell({ children }: { children: React.ReactNode }) {
         © 2026 {profile.name} · {profile.city}, {profile.region}, India ·{' '}
         <Link href='/' className='underline underline-offset-4'>
           Home
-        </Link>
+        </Link>{' '}
+        ·{' '}
+        <a href={profile.instagram.url} target='_blank' rel='me noopener noreferrer' className='underline underline-offset-4'>Instagram {profile.instagram.handle}</a>
       </footer>
     </div>
   )

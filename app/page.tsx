@@ -3,11 +3,12 @@ import Nexa from '@/components/ui/nexa-canvas-hero'
 import Link from 'next/link'
 import { JsonLd } from '@/components/json-ld'
 import { crumbs, faqNode, graph, personNode, taprizzNode, websiteNode } from '@/lib/jsonld'
-import { SITE_URL, facts, faqs, gallery, images, profile, punchLines, startup, stats, timeline } from '@/lib/profile'
+import { SITE_URL, facts, faqs, gallery, images, profile, punchLines, startup, stats, timeline, topAwards } from '@/lib/profile'
 
 const nav = [
   { label: 'About', href: '#about' },
   { label: 'Achievements', href: '#achievements' },
+  { label: 'Awards', href: '#awards' },
   { label: 'Startup', href: '#startup' },
   { label: 'Quick facts', href: '#facts' },
   { label: 'Gallery', href: '#gallery' },
@@ -77,7 +78,10 @@ export default function Home() {
             ))}
           </dl>
           <p className='mt-6 flex flex-wrap gap-3 text-sm font-semibold'>
-            <Link href='/sports' className='bg-foreground text-background rounded-lg px-4 py-2'>
+            <Link href='/awards' className='bg-foreground text-background rounded-lg px-4 py-2'>
+              Awards →
+            </Link>
+            <Link href='/sports' className='rounded-lg border px-4 py-2'>
               All medals and results →
             </Link>
             <Link href='/taprizz' className='rounded-lg border px-4 py-2'>
@@ -109,6 +113,30 @@ export default function Home() {
             sizes='(min-width: 768px) 440px, 100vw'
             className='mx-auto max-h-[560px] w-auto rounded-2xl border object-cover'
           />
+        </section>
+
+        <section id='awards' aria-labelledby='awards-h'>
+          <h2 id='awards-h' className='text-3xl font-black tracking-tight sm:text-4xl'>
+            Awards, MPS International 2026-27
+          </h2>
+          <div className='mt-8 grid gap-6 md:grid-cols-2'>
+            {topAwards.map(a => {
+              const img = a.id === 'principals-trophy' ? images.trophy : images.ncc
+              return (
+                <article key={a.id} className='bg-card overflow-hidden rounded-2xl border'>
+                  <Image src={img.src} alt={img.alt} width={img.w} height={img.h} sizes='(min-width: 768px) 50vw, 100vw' loading='lazy' className={`h-72 w-full object-cover ${a.id === 'principals-trophy' ? 'object-[50%_68%]' : 'object-top'}`} />
+                  <div className='p-6'>
+                    <p className='text-foreground/60 text-xs font-semibold tracking-[0.12em] uppercase'>{a.by} · {a.year}</p>
+                    <h3 className='mt-2 text-3xl font-black'>{a.title}</h3>
+                    <p className='text-foreground/75 mt-3 leading-relaxed'>{a.text}</p>
+                  </div>
+                </article>
+              )
+            })}
+          </div>
+          <Link href='/awards' className='mt-5 inline-block text-sm font-semibold underline underline-offset-4'>
+            All awards and recognition →
+          </Link>
         </section>
 
         <section id='startup' aria-labelledby='startup-h'>
@@ -194,8 +222,10 @@ export default function Home() {
 
       <footer className='text-foreground/60 border-t px-5 py-8 text-center text-sm'>
         © 2026 {profile.name} · {profile.city}, {profile.region}, India ·{' '}
+        <Link href='/awards' className='underline underline-offset-4'>Awards</Link> ·{' '}
         <Link href='/sports' className='underline underline-offset-4'>Sports</Link> ·{' '}
-        <Link href='/taprizz' className='underline underline-offset-4'>Taprizz</Link>
+        <Link href='/taprizz' className='underline underline-offset-4'>Taprizz</Link> ·{' '}
+        <a href={profile.instagram.url} target='_blank' rel='me noopener noreferrer' className='underline underline-offset-4'>Instagram {profile.instagram.handle}</a>
       </footer>
     </main>
   )

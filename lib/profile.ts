@@ -7,11 +7,12 @@ export const profile = {
   region: 'Rajasthan',
   country: 'IN',
   school: 'MPS International, Jaipur',
-  tagline: 'Founder of Taprizz. Sports Captain of MPS International. National medallist in Taekwondo and Muay Thai. NCC Best Cadet. From Jaipur.',
-  headline: 'Founder of Taprizz & National Medallist from Jaipur',
+  tagline: 'Principal’s Trophy winner and Best NCC Cadet. Founder of Taprizz. National medallist in Taekwondo and Muay Thai. Sports Captain of MPS International. From Jaipur.',
+  headline: 'Principal’s Trophy Winner, Best NCC Cadet & Founder of Taprizz, Jaipur',
   // Add real profile links here (Instagram, LinkedIn, Taprizz website...). They are fed into the structured data
   // as `sameAs`, which is how Google and AI tools confirm that all these pages are the same person.
-  sameAs: [] as string[],
+  sameAs: ['https://www.instagram.com/saksham.builds.co/'] as string[],
+  instagram: { handle: '@saksham.builds.co', url: 'https://www.instagram.com/saksham.builds.co/' },
   summary:
     'Saksham Barnela is a young personality from Jaipur, Rajasthan, and the son of Govind Sharma. A student of MPS International since class 1, he is an entrepreneur, a national-level athlete in two sports (Taekwondo and Muay Thai), a singer, an artist, a class 10th merit holder, an NCC best cadet and an RSS volunteer, with achievements across academics, cultural activities and sports.',
   roles: ['Founder of Taprizz', 'National Medallist', 'Sports Captain', 'NCC Best Cadet', 'Singer', 'Artist']
@@ -144,7 +145,15 @@ export const faqs = [
   },
   {
     q: 'What awards has Saksham Barnela received at MPS International?',
-    a: 'He received the Principal’s Trophy and the Best NCC Cadet award at the 2026-27 annual function, and served as Deputy Head Boy and Sports Captain.'
+    a: 'Saksham Barnela won the Principal’s Trophy of MPS International and the Best NCC Cadet award at the annual function of the 2026-27 session. He has also served as Sports Captain and Deputy Head Boy.'
+  },
+  {
+    q: 'Did Saksham Barnela win the Principal’s Trophy?',
+    a: 'Yes. He was awarded the Principal’s Trophy of MPS International, Jaipur, at the annual function of the 2026-27 session.'
+  },
+  {
+    q: 'Who is the Best NCC Cadet of MPS International?',
+    a: 'Saksham Barnela received the Best NCC Cadet award at the MPS International annual function of 2026-27. He was earlier the highest medal achiever in NCC (CATC-II).'
   },
   {
     q: 'What are his academic results?',
@@ -241,16 +250,17 @@ export const startup = {
 }
 
 export const punchLines = [
+  'Principal’s Trophy winner and Best NCC Cadet, MPS International 2026‑27.',
   'Founder of Taprizz, built alongside Class 12.',
   'National medallist: Gold at Taekwondo Nationals, Bronze at the Muay Thai Senior Nationals.',
   'Sports Captain and Deputy Head Boy of MPS International.',
-  'NCC Best Cadet and Principal’s Trophy winner, 2026‑27.',
   '94% in Class 10. On stage as a singer. Medals since Class 2.',
   'From Jaipur, Rajasthan.'
 ]
 
 export const facts: [string, string][] = [
   ['Full name', 'Saksham Barnela'],
+  ['Top awards', 'Principal’s Trophy of MPS International and the Best NCC Cadet award, annual function 2026-27'],
   ['From', 'Jaipur, Rajasthan, India'],
   ['Father', 'Govind Sharma'],
   ['School', 'MPS International, Jaipur (Class 1 to Class 12)'],
@@ -287,4 +297,32 @@ export const medals: Medal[] = [
   { year: '2024-25', event: '68th School Games District', sport: 'Taekwondo', level: 'District', result: 'Silver' },
   { year: '2023-24', event: 'Volleyball tournament', sport: 'Volleyball', level: 'Inter-school', result: 'Silver' },
   { year: '2018-19', event: 'Inter-school Taekwondo, St. Edmunds School', sport: 'Taekwondo', level: 'Inter-school', result: 'Silver' }
+]
+
+export const topAwards = [
+  {
+    id: 'principals-trophy',
+    title: 'Principal’s Trophy',
+    by: 'MPS International, Jaipur',
+    year: '2026-27',
+    text: 'Awarded the Principal’s Trophy of MPS International at the annual function of the 2026-27 session, together with a Certificate of Appreciation.'
+  },
+  {
+    id: 'best-ncc-cadet',
+    title: 'Best NCC Cadet',
+    by: 'MPS International NCC, Jaipur',
+    year: '2026-27',
+    text: 'Honoured with the Best NCC Cadet award at the same annual function. Earlier he held the title of highest medal achiever in NCC (CATC-II, Class 9) and led a self-defence training camp at the CATC NCC camp.'
+  }
+]
+
+export const moreAwards = [
+  'Sports Captain of MPS International (2026-27)',
+  'Deputy Head Boy of MPS International (2025-26)',
+  'Gold, Taekwondo Nationals (2025-26)',
+  'Bronze, 7th Official Muay Thai Senior Nationals (2025-26)',
+  'Class 10 merit holder, 94% in the CBSE boards (2024-25)',
+  'Title of highest medal achiever in NCC, CATC-II (2023-24)',
+  'Gold, solo singing (2023-24)',
+  'Appreciated by Mrs. Seema Mishra for singing her song with her at Fun Festa 2024'
 ]
