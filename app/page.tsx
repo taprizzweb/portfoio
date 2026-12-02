@@ -38,6 +38,7 @@ export default function Home() {
       />
 
       <Nexa
+        tools={false}
         brand={{ mark: 'SB', name: 'SAKSHAM', href: '#top' }}
         navLinks={nav}
         status={{ label: 'Founder of Taprizz, Jaipur', href: '#startup' }}

@@ -294,6 +294,8 @@ export interface NexaProps extends Omit< HTMLAttributes< HTMLDivElement >, 'titl
   keyboardShortcuts?: boolean
   /** Forces reduced motion on or off. Default: follows `prefers-reduced-motion`. */
   reducedMotion?: boolean
+  /** Shows the tool rail (select, marquee, zoom, brush, text, pen), the canvas bar and click-to-edit headline. Set `false` for a clean public hero. Default: `true`. */
+  tools?: boolean
 }
 
 /* -------------------------------------------------------------------------- */
@@ -2440,6 +2442,7 @@ const StatsRow = ({ stats, interactive }: { stats: NexaStat[]; interactive: bool
 /* -------------------------------------------------------------------------- */
 
 interface NavbarProps {
+  tools: boolean
   brand?: NexaBrand
   navLinks: NexaNavLink[]
   status?: NexaAction
@@ -2448,7 +2451,7 @@ interface NavbarProps {
 const FOCUS_RING =
   'outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background'
 
-const Navbar = ({ brand, navLinks, status }: NavbarProps) => {
+const Navbar = ({ brand, navLinks, status, tools }: NavbarProps) => {
   // States
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -2483,7 +2486,7 @@ const Navbar = ({ brand, navLinks, status }: NavbarProps) => {
     >
       <nav
         aria-label='Primary'
-        className='flex h-(--nx-nav) items-center justify-between gap-6 pr-4 pl-(--nx-rail-inset) sm:pr-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:pr-7'
+        className={cn('flex h-(--nx-nav) items-center justify-between gap-6 pr-4 sm:pr-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:pr-7', tools ? 'pl-(--nx-rail-inset)' : 'pl-5 sm:pl-8')}
       >
         {brand ? (
           <a href={brand.href ?? '#'} className={cn('nx-hit flex items-center gap-3 justify-self-start rounded-md', FOCUS_RING)}>
@@ -3115,6 +3118,7 @@ interface HeroProps {
   titleMaxLines: number
   maxZoom: number
   keyboardShortcuts: boolean
+  tools: boolean
 }
 
 const Hero = ({
@@ -3133,7 +3137,8 @@ const Hero = ({
   titleMaxLength,
   titleMaxLines,
   maxZoom,
-  keyboardShortcuts
+  keyboardShortcuts,
+  tools
 }: HeroProps) => {
   // States
   const [store] = useState(createPointerStore)
@@ -3286,10 +3291,10 @@ const Hero = ({
 
   return (
     <section ref={sectionRef} aria-labelledby={headingId} className='nx-hero relative flex'>
-      <Toolbar tool={tool} onTool={handleTool} onReset={handleReset} open={railOpen} onClose={handleRailClose} />
+      {tools && <Toolbar tool={tool} onTool={handleTool} onReset={handleReset} open={railOpen} onClose={handleRailClose} />}
 
       {/* Phone: tapping outside the open tool panel closes it. */}
-      {railOpen && (
+      {tools && railOpen && (
         <button
           type='button'
           aria-label='Close tools'
@@ -3329,7 +3334,7 @@ const Hero = ({
                   origin={origin}
                   onStart={handleStartEdit}
                   onDone={() => setEditing(false)}
-                  interactive={tool === 'select' || tool === 'move'}
+                  interactive={tools && (tool === 'select' || tool === 'move')}
                   maxLength={titleMaxLength}
                   maxLines={titleMaxLines}
                   boxRef={titleBoxRef}
@@ -3409,6 +3414,7 @@ const Hero = ({
         </m.div>
 
         {/* Tool layers: above the artwork, below the panels. Idle tools let clicks through. */}
+        {tools && (
         <div className='pointer-events-none absolute inset-0 z-30'>
           <BrushLayer active={tool === 'brush'} />
           <PenLayer active={tool === 'pen'} paths={paths} onPaths={setPaths} />
@@ -3430,7 +3436,9 @@ const Hero = ({
             />
           )}
         </div>
+        )}
 
+        {tools && (
         <m.div
           initial={reduce ? false : { opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -3464,6 +3472,7 @@ const Hero = ({
             {readout}
           </span>
         </m.div>
+        )}
 
         <StatsRow stats={stats} interactive={!CAPTURING.includes(tool)} />
       </div>
@@ -3508,6 +3517,7 @@ export const Nexa = ({
   viewportHeight = '100dvh',
   keyboardShortcuts = true,
   reducedMotion,
+  tools = true,
   className,
   style,
   ...rest
@@ -3595,7 +3605,7 @@ export const Nexa = ({
       <style>{NEXA_CSS}</style>
       <NexaContext.Provider value={context}>
         <LazyMotion features={domMax}>
-          {hasNav && <Navbar brand={brand} navLinks={navLinks} status={status} />}
+          {hasNav && <Navbar brand={brand} navLinks={navLinks} status={status} tools={tools} />}
           <Hero
             headingId={headingId}
             title={title}
@@ -3612,7 +3622,8 @@ export const Nexa = ({
             titleMaxLength={titleMaxLength}
             titleMaxLines={titleMaxLines}
             maxZoom={maxZoom}
-            keyboardShortcuts={keyboardShortcuts}
+            keyboardShortcuts={keyboardShortcuts && tools}
+            tools={tools}
           />
         </LazyMotion>
       </NexaContext.Provider>
